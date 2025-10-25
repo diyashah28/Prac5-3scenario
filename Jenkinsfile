@@ -28,7 +28,7 @@
  }*/
  stage('Run Tests') {
  steps {
- bat 'docker run --rm demo1_jenkins_as_container_webapp pytest || echo "No tests found"'
+ bat 'docker run --rm demo2_jenkins_as_container_webapp pytest || echo "No tests found"'
  }
  }
  stage('Deploy Containers') {
