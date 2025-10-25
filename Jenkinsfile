@@ -8,7 +8,7 @@
  stages {
     stage('Checkout Code') {
  steps {
- git branch: 'main', url: 'file:///C:/Users/LENOVO/Desktop/7thSem/MLOps/Prac5_2scenario'
+ git branch: 'main', url: 'https://github.com/diyashah28/Prac5-3scenario.git'
  }
  }
  stage('Show Workspace') {
